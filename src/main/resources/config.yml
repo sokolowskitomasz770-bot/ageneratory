@@ -1,0 +1,4 @@
+# Ile bloków generator odnawia na jeden tick (mniej = mniejsze obciążenie serwera)
+batch-per-tick: 3000
+# Maksymalna objętość jednego generatora (liczba bloków)
+max-volume: 500000

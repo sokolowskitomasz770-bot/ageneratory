@@ -1,0 +1,16 @@
+name: NemoGeneratory
+main: pl.generatory.GeneratoryPlugin
+version: 1.0.0
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  ageneratory:
+    description: Panel admina generatorów
+    usage: /ageneratory [wand|create <nazwa>]
+    permission: generatory.admin
+  ustawienia:
+    description: Ustawienia generatorów gracza
+    usage: /ustawienia
+permissions:
+  generatory.admin:
+    default: op
